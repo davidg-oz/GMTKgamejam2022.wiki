@@ -15,7 +15,7 @@ Matt
 David - Paperwork
 - [ ] Wiki
 - [ ] Menu Page
-- [ ]Game Overview
+- [ ] Game Overview
 - [ ] Story Board
 - [ ] ToDo List
 - [ ] Credits
