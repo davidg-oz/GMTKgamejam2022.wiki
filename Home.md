@@ -4,10 +4,9 @@ Welcome to the GMTKgamejam2022 GCTechSpace Wiki
 * [Submission Requirements](https://github.com/davidg-oz/GMTKgamejam2022/wiki/Submission-Requirements)
 * [Game Overview](https://github.com/davidg-oz/GMTKgamejam2022/wiki/Game-Overview)
 * [Credits](https://github.com/davidg-oz/GMTKgamejam2022/wiki/Credits)
-    * Local Sponsers
-    * Any content used
+    
 
-* Actors
+* [Actors](https://github.com/davidg-oz/GMTKgamejam2022/wiki/Actors)
     * Heath - Team Lead
     * Jerome
     * Matt
