@@ -9,12 +9,8 @@ Jerome
 - [x] - Dice
 - [ ] - Wraps
 
-Jerome
-- Dice
-- Wraps
-
 Matt
-- [ ] - Unity Object
+- [ ] - Health System
 
 David - Paperwork
 - [ ] Wiki
@@ -23,4 +19,9 @@ David - Paperwork
 - [ ] Story Board
 - [ ] ToDo List
 - [ ] Credits
-  
+
+Skip 
+- [ ] - Cameras  
+
+Miles
+- [ ] - Existing
