@@ -8,11 +8,4 @@ Welcome to the GMTK Game Jam 2022 GCTechSpace
 * [Game Overview](https://github.com/davidg-oz/GMTKgamejam2022/wiki/Game-Overview)
 * [Credits](https://github.com/davidg-oz/GMTKgamejam2022/wiki/Credits)
 * [Actors](https://github.com/davidg-oz/GMTKgamejam2022/wiki/Actors)
-    * Heath - Team Lead
-    * Jerome
-    * Matt
-    * David
-    * Skip
-    * Miles
-    * Tim
 
