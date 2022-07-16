@@ -3,7 +3,7 @@
 * Upload game to [itch.io](https://itch.io/game/new)
 
 ## Upload Requirements
-- [ ]Title
+- [ ] Title
   - Snake Eyes
 - [ ] Project URL
 - [ ] Short Description
