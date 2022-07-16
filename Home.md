@@ -1,7 +1,7 @@
 Welcome to the GMTKgamejam2022 GCTechSpace Wiki
 
 * [Todo List](https://github.com/davidg-oz/GMTKgamejam2022/wiki/ToDo-List)
-* Submission Requirements
+* [Submission Requirements](https://github.com/davidg-oz/GMTKgamejam2022/wiki/Submission-Requirements)
 * Game Overview
 * Credits
     * Local Sponsers
