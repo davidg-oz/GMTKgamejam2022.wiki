@@ -1,8 +1,5 @@
-Jobs Outstanding
-
-Heath
+Heath - Team Lead
 - [ ] Tower
-
 
 Jerome
 - [X] - Fonts
