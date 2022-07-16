@@ -8,6 +8,7 @@
 - [ ] Project URL - TBA
 - [ ] Short Description
   - <i>Shown when we link to your project. Avoid duplicating your project's title</i>
+  - Roll the dice down the tower
 - Classification
   - [X] Games - A piece of software you can play
 - [X] Kind of Project - Unity < 5.3
@@ -23,10 +24,12 @@
 - Details
     - Description - HTML Game Page
 - Genre
+  - [X] Puzzle
 - Tags
-  - Dice
-- App Store Links
+  - Dice Unity Puzzle 3D
+- App Store Links - N/A
 - Custom Noun
+  - [X] Blank defaults to game 
 - [X] Community - Disabled
 
 Additional Stuff
