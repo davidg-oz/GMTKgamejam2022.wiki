@@ -3,15 +3,14 @@
 * Upload game to [itch.io](https://itch.io/game/new)
 
 ## Upload Requirements
-- Title
-  - Suggestions
-    - Snake Eyes
-- Project URL
-- Short Description
-  - TBA
+- [ ]Title
+  - Snake Eyes
+- [ ] Project URL
+- [ ] Short Description
+  - <i>Shown when we link to your project. Avoid duplicating your project's title</i>
 - Classification
-  - Game, ...
-- Kind of Project
+  - [X] Games - A piece of software you can play
+- [X] Kind of Project - Unity < 5.3
 - Release Status
 - Pricing
   - Free
@@ -25,4 +24,7 @@
   - Dice
 - App Store Links
 - Custom Noun
-- Upload Cover Image
+- [X] Community - Disabled
+
+Additional Stuff
+- [ ] Upload Cover Image - In Progress
