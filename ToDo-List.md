@@ -1,7 +1,13 @@
 Jobs Outstanding
 
 Heath
-- Tower
+- [ ] Tower
+
+
+Jerome
+- [X] - Fonts
+- [x] - Dice
+- [ ] - Wraps
 
 Jerome
 - Dice
