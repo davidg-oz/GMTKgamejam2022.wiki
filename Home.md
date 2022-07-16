@@ -1,4 +1,5 @@
 Welcome to the GMTKgamejam2022 GCTechSpace Wiki
+![gcts](https://github.com/davidg-oz/GMTKgamejam2022/wiki/img/gcts_logo_shadow.webp)
 
 * [Todo List](https://github.com/davidg-oz/GMTKgamejam2022/wiki/ToDo-List)
 * [Submission Requirements](https://github.com/davidg-oz/GMTKgamejam2022/wiki/Submission-Requirements)
