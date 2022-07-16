@@ -8,9 +8,11 @@ Jerome
 - [X] - Fonts
 - [x] - Dice
 - [ ] - Wraps
+- [ ] - Sound
 
 Matt
 - [ ] - Health System
+- [ ] - Attributes
 
 David - Paperwork
 - [ ] Wiki
