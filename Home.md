@@ -1,4 +1,4 @@
-Welcome to the GMTKgamejam2022 wiki!
+Welcome to the GMTKgamejam2022 GCTechSpace Wiki
 
 * [Todo List](https://github.com/davidg-oz/GMTKgamejam2022/wiki/ToDo-List)
 * Submission Requirements
@@ -6,3 +6,12 @@ Welcome to the GMTKgamejam2022 wiki!
 * Credits
     * Local Sponsers
     * Any content used
+
+* Actotrs
+    * Heath - Team Lead
+    * Jerome
+    * Matt
+    * David
+    * Skip
+    * Time
+
