@@ -14,14 +14,13 @@ Jerome
 - Wraps
 
 Matt
-- Unity Object
+- [ ] - Unity Object
 
-David
-- Paperwork(Wiki)
-  - Menu Page
-  - Game Overview
-    - Story Board
-  - Store Board
-  - ToDo List
-  - Credits
+David - Paperwork
+- [ ] Wiki
+- [ ] Menu Page
+- [ ]Game Overview
+- [ ] Story Board
+- [ ] ToDo List
+- [ ] Credits
   
