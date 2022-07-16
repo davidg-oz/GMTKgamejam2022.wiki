@@ -13,5 +13,6 @@ Welcome to the GMTK Game Jam 2022 GCTechSpace
     * Matt
     * David
     * Skip
-    * Time
+    * Miles
+    * Tim
 
